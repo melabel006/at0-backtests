@@ -1,0 +1,8 @@
+# market data is downloaded at run time, never committed
+data/
+*.csv
+*.json
+__pycache__/
+*.pyc
+.venv/
+.env
