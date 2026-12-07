@@ -26,7 +26,7 @@ python -m unittest discover -s tests          # unit tests, synthetic data, no n
 |---|---|---|
 | [I Tested the "86% Win Rate" MACD Strategy](https://www.youtube.com/watch?v=o5bAIZ6ReO0) | TradingLab's "BEST MACD Trading Strategy [86% Win Rate]" title vs the plain 12/26/9 crossover | `video_tests.py macd` |
 | [I Tested the "70% Win Rate" Bollinger Strategy](https://www.youtube.com/watch?v=w1-tK-4wI1U) | Bollinger Band mean reversion | `video_tests.py bollinger` |
-| [I Tested the Famous RSI Rule on Bitcoin. Holding Won.](https://www.youtube.com/watch?v=vJ5gIsl2Qco) | RSI below 30 buy, above 70 sell | `video_tests.py rsi` |
+| [I Tested the Famous RSI Rule on Bitcoin. Holding Won.](https://www.youtube.com/watch?v=ZBSXes2Xdh4) | RSI below 30 buy, above 70 sell | `video_tests.py rsi` |
 | [I Tested Bitcoin's Golden Cross. Doing Nothing Won.](https://www.youtube.com/watch?v=wcWM1FCiYFE) | 50/200-day golden cross | `video_tests.py golden-cross` |
 | [I Tested Buying Every 10% Bitcoin Dip](https://www.youtube.com/watch?v=hPtbXkdlRXE) | buy the dip | `video_tests.py dip` |
 | [200 Coin Flips, One Beat Bitcoin. Then It Didn't](https://www.youtube.com/watch?v=zFVNE7uycGg) | luck vs skill: the luckiest of 200 random strategies | `video_tests.py coin-flips` |
